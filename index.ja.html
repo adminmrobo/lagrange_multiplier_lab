@@ -45,7 +45,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 <meta property="og:title" content="座標で見るラグランジュ乗数 — 柵の中の最適点">
 <meta property="og:description" content="等高線が柵に触れる点を探す。工場の労働・資本と回帰の重みが同じ絵で解けます。">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://adminmrobo.github.io/lagrange_multiplier_lab/">
+<meta property="og:url" content="https://adminmrobo.github.io/lagrange_multiplier_lab/index.ja.html">
 <meta property="og:image" content="https://adminmrobo.github.io/lagrange_multiplier_lab/img/cover.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -405,7 +405,8 @@ details.eqx[open] summary{margin-bottom:6px}
 
 
 
-<!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix --><link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans JP",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}h1,h2,h3{word-break:auto-phrase!important}</style>
+<!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix -->
+<link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"Noto Sans JP",system-ui,sans-serif}</style><style data-i18n-cjk>*{word-break:normal!important;line-break:strict}h1,h2,h3{word-break:auto-phrase!important}</style>
 <style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
 <nav class="top" aria-label="セクションへ移動"><div class="row">
@@ -531,7 +532,7 @@ details.eqx[open] summary{margin-bottom:6px}
   <div class="assume"><b>3・4段階の仮定</b> ① 工場の生産量 Q = 2√(L·K): 人 L 人と機械 K 台(説明用の式)。② 賃金 w = 5万円、機械の使用料 r = 10万円と決まっている(完全競争)。③ 納品量 16トンは必ず守る(等式の柵)。④ この生産関数は人と機械を同時に二倍にすると生産も二倍(規模に関して収穫一定)なので、限界費用 λ は生産量によらず 7.07 で一定であり、平均費用とも同じ。普通の工場のように生産を増やすほど費用が急に上がるなら、λ も生産量によって変わる。</div>
   <div class="pair">
     <div><div class="tl">日常でいえば</div>16トンを作る方法はたくさんあります。人を多く使って機械を少なくするか、その逆か。その組み合わせを結んだ曲線が<b>等量線</b>(16トンの柵)です。同じお金がかかる組み合わせは直線(<b>等費用線</b>)です。直線を内側へ引いていき、曲線にちょうど触れる点が最も安い組み合わせです。</div>
-    <div><div class="tr">数学では</div>Only the second step and its role change. The contours of the objective (cost 5L + 10K) are straight lines, and the fence (2√(LK) = 16) is a curve. At the point of contact, the two arrows are parallel: ∇cost = λ∇production.</div>
+    <div><div class="tr">数学では</div>2段階と役割だけが変わります。目的（費用 5L + 10K）の等高線は直線で、囲い（2√(LK) = 16）は曲線です。接する点で二本の矢印が並びます: ∇費用 = λ∇生産。</div>
   </div>
   <div class="dialog lvtalk" data-dlg="s3talk"></div>
   <div class="panel">
@@ -552,7 +553,7 @@ details.eqx[open] summary{margin-bottom:6px}
   <h2 id="h-s4"><span class="hex">4</span>微分で同じ答え — そして λ = 限界費用 <span class="sub">シアの質問</span></h2>
   <div data-dlg="s4"></div>
   <div class="easy"><details class="ez-why" open><summary>なぜこの方法を使うのか</summary><ol><li>問題: 3段階の「触れる点」を目分量ではなく正確な数字で求めたい。</li><li>前の方法の限界: 絵では大体 11人・6台までしか読めない。入力が三つ以上あれば描くこともできない。</li><li><b>この方法の解法：接する点の条件（二つの矢印が平行）を式で書く。工場では「万円あたりの生産が人と機械で同じ」になる。</b></li></ol><p class="ez-easy"><b>やさしく言えば</b> 1万円を人に使っても、機械に使っても、生産が同じだけ増えるまで分ける。</p></details>
-  <div class="ez-math"><div class="ez-t">数式が苦手な方のために — シアが聞き、ハルが答えます</div><div class="ez-q"><img data-mood="sia_think" alt="" aria-hidden="true" style="border-color:var(--c-sia)"><p>ℒ = 5L + 10K − λ(2√(LK) − 16)… Isn't λ just a helper number for the calculation?</p></div><p><b>学校の数学で見ると</b> 中学校の<b>連立方程式</b>です。未知数 L, K に「16トン」の条件が一つ付くので、その条件を守らせる数字 λ を一つ増やして、式三つを一緒に解きます。</p><table class="ez-tb"><thead><tr><th>式のかけら</th><th>読み方</th></tr></thead><tbody><tr><td>MP<sub>L</sub> = √(K/L)</td><td>人一人増やしたときの生産(偏微分)</td></tr><tr><td>MP<sub>K</sub> = √(L/K)</td><td>機械一台増やしたときの生産</td></tr><tr><td>MP<sub>L</sub> ÷ 5 = MP<sub>K</sub> ÷ 10</td><td>万円あたりの生産が同じ → K/L = 1/2</td></tr><tr><td>λ = 5 ÷ MP<sub>L</sub></td><td>1トン多く作るのにかかるお金</td></tr></tbody></table><p><b>数字で一度やってみる</b> L = 2K を 2√(LK) = 16 に入れると K = 5.66 台、L = 11.31 人、費用 113.14 万円。このとき人 1 万円あたりの生産 0.707 ÷ 5 = 0.1414、機械 1 万円あたりの生産 1.414 ÷ 10 = 0.1414 で等しい。λ = 5 ÷ 0.707 = <b>7.07</b>。実際に 17 トンの最安費用は 120.21 で、<b>7.07</b> だけ増える。</p><div class="ez-q ez-c"><img data-mood="asst_spark" alt="" aria-hidden="true"><p>λ は補助の数字ではなく「柵1トンの値打ち」です。経済学では限界費用と呼びます。</p></div></div></div>
+  <div class="ez-math"><div class="ez-t">数式が苦手な方のために — シアが聞き、ハルが答えます</div><div class="ez-q"><img data-mood="sia_think" alt="" aria-hidden="true" style="border-color:var(--c-sia)"><p>ℒ = 5L + 10K − λ(2√(LK) − 16)… λは計算のための補助数字ではないのですか？</p></div><p><b>学校の数学で見ると</b> 中学校の<b>連立方程式</b>です。未知数 L, K に「16トン」の条件が一つ付くので、その条件を守らせる数字 λ を一つ増やして、式三つを一緒に解きます。</p><table class="ez-tb"><thead><tr><th>式のかけら</th><th>読み方</th></tr></thead><tbody><tr><td>MP<sub>L</sub> = √(K/L)</td><td>人一人増やしたときの生産(偏微分)</td></tr><tr><td>MP<sub>K</sub> = √(L/K)</td><td>機械一台増やしたときの生産</td></tr><tr><td>MP<sub>L</sub> ÷ 5 = MP<sub>K</sub> ÷ 10</td><td>万円あたりの生産が同じ → K/L = 1/2</td></tr><tr><td>λ = 5 ÷ MP<sub>L</sub></td><td>1トン多く作るのにかかるお金</td></tr></tbody></table><p><b>数字で一度やってみる</b> L = 2K を 2√(LK) = 16 に入れると K = 5.66 台、L = 11.31 人、費用 113.14 万円。このとき人 1 万円あたりの生産 0.707 ÷ 5 = 0.1414、機械 1 万円あたりの生産 1.414 ÷ 10 = 0.1414 で等しい。λ = 5 ÷ 0.707 = <b>7.07</b>。実際に 17 トンの最安費用は 120.21 で、<b>7.07</b> だけ増える。</p><div class="ez-q ez-c"><img data-mood="asst_spark" alt="" aria-hidden="true"><p>λ は補助の数字ではなく「柵1トンの値打ち」です。経済学では限界費用と呼びます。</p></div></div></div>
   <div class="dialog lvtalk" data-dlg="s4talk"></div>
   <div class="panel">
     <div class="ptitle">16トンの柵（等量線）に沿って歩きながら、コストと「万円あたりの生産」を見る</div>
@@ -1058,7 +1059,7 @@ var CIRC=ellipse(0,0,1,1);
 
 /* ── 대사 ── */
 var DLG={
- hero:[["doc","doc_front","Today Haru presents. Sia and Mõa ask, and Haru answers. The topic is \"finding the best point when there is a fence.\" If you get stuck, the fruit fly and Ababoat will help."],
+ hero:[["doc","doc_front","오늘은 하루가 발표하는 날입니다. 시아와 모아가 묻고, 하루가 답해요. 주제는 \"울타리가 있을 때 가장 좋은 점 찾기\"입니다. 막히면 초파리와 주판봇이 도와줄 거예요."],
        ["asst","asst_tremble","わ、私がですか? ラグランジュ乗数を…? まだ心の準備が…"],
        ["x1","x1_worry","(…!)"],
        ["sia","sia_explain","先輩、ゆっくりで大丈夫ですよ。質問は8つ、やさしいものから行きますね。"],
@@ -1066,60 +1067,60 @@ var DLG={
  s1:[["sia","sia_think","ハル先輩、最初の質問です。等高線の地図で、傾きの矢印はなぜいつも等高線と直角なんですか?"],
      ["asst","asst_nervous","え、えっと… そういうものだと習ったんですが…"],
      ["x2","x2_worry","(ドキドキ)"],
-     ["fly","fly_point","Move the \"move the point\" slider. Look at the angle number between the arrow and the contour line."],
+     ["fly","fly_point","\"점 옮기기\" 슬라이더를 움직여 봐. 화살표와 등고선 사이 각도 숫자를 보면 돼."],
      ["asst","asst_report","あ、いつも90°ですね! 等高線に沿って進むと高さが変わらないから、一番速く上る向きは、その線と直角になるしかないんですね。"]],
- s1end:[["doc","doc_board","To summarize: the arrow (slope) points in the steepest uphill direction, and contour lines are paths of equal height, so the two are always perpendicular. This one right angle is the key to today's eight questions. Get into the habit of finding the direction where \"height doesn't change\" on the map."]],
+ s1end:[["doc","doc_board","정리합니다. 화살표(기울기)는 가장 가파른 오르막, 등고선은 높이가 같은 길이라서 둘은 늘 직각입니다. 오늘 여덟 질문의 열쇠가 바로 이 직각 하나예요. 지도에서 \"높이가 안 변하는 방향\"을 찾는 습관을 들이면 됩니다."]],
  s2:[["moa","moa_think","先輩、丸い囲い x² + y² = 1 の上だけを歩かなければならないとき、x + y が一番大きいのはどこですか?"],
      ["asst","asst_sweat","か、囲いですか…? 微分して0にすると… あれ、0にならない…"],
      ["x3","x3_dizzy","(くるくる)"]],
  s2talk:[["robo","robo_calc","x + y を微分すると傾きは1だから、0にはなりません。答えがない! 計算終了。"],
-         ["fly","fly_magnify","That's because you calculated without the fence. Raise the \"straight-line height c\" and find the moment it last touches the circle."],
+         ["fly","fly_magnify","울타리를 빼고 계산했으니까 그렇지. \"직선 높이 c\"를 올려서 원에 마지막으로 닿는 순간을 찾아봐."],
          ["asst","asst_spark","当たる瞬間が c = 1.414、点は (0.707, 0.707)! その点で矢印が二つ一直線上にあります。"]],
- s2end:[["doc","doc_board","All three methods gave the same answer. Whether you convert to angles and do a one-variable derivative, push the straight line, or match the arrows, you get (0.707, 0.707). And λ = 0.707 means \"if the fence widens by 0.01, the maximum value grows by about 0.007.\" This number becomes \"the value of one constraint\" in practice."]],
+ s2end:[["doc","doc_board","세 가지 길이 같은 답을 냈죠. 각도로 바꿔 1변수 미분을 해도, 직선을 밀어도, 화살표를 맞춰도 (0.707, 0.707)입니다. 그리고 λ = 0.707은 \"울타리를 0.01 넓히면 가장 큰 값이 약 0.007 커진다\"는 뜻이에요. 이 숫자가 업무에서 \"조건 하나의 값어치\"가 됩니다."]],
  s3:[["moa","moa_report","今度は工場の質問です。16トンを必ず作るなら、人何人・機械何台が一番安いですか?"],
      ["asst","asst_nervous","今度は囲いが円じゃなくて曲がった線だ… それに直線は費用ですよね…"],
      ["x1","x1_worry","(ワクワク)"]],
  s3talk:[["robo","robo_coin","人の賃金は機械の使用料の半分です。だから人だけたくさん使えば一番安いですよね!"],
-         ["fly","fly_point","Reduce the \"money to spend C\" and pull the straight line inward. Stop when it touches the curve at exactly one point."],
+         ["fly","fly_point","\"쓸 돈 C\"를 줄여서 직선을 안쪽으로 당겨 봐. 곡선에 딱 한 점에서 닿을 때 멈추면 돼."],
          ["asst","asst_report","113.14万円で当たります! 人11.3人、機械5.7台。人だけだと曲線に届きません。"]],
- s3end:[["doc","doc_board","It's the same picture as step 2. Only the roles changed: the target's contour is a straight line, and the fence is a curve. So \"the cheapest combination\" becomes the problem of finding the touching point by sight. As Ababoat said, the picture also shows that only increasing the cheap side doesn't grow production much."]],
- s4:[["sia","sia_think","Senior, why exactly does \"output per 10k won\" become equal for people and machines at that point? And isn't λ just a number for calculation?"],
+ s3end:[["doc","doc_board","2단계와 같은 그림입니다. 역할만 바뀌었어요: 목표의 등고선이 직선, 울타리가 곡선. 그래서 \"가장 싼 조합\"은 눈으로 닿는 점을 찾는 문제가 됩니다. 주판봇 말처럼 싼 쪽만 늘리면 생산이 잘 늘지 않는다는 것도 그림이 보여 줬죠."]],
+ s4:[["sia","sia_think","선배, 그 점에서 왜 하필 \"만 원당 생산\"이 사람과 기계에서 같아져요? 그리고 λ는 그냥 계산용 숫자 아니에요?"],
      ["asst","asst_sweat","λ、λは… どこかで見たんですけど…"],
      ["x2","x2_dizzy","(…)"]],
  s4talk:[["robo","robo_calc","λ は計算を合わせるために入れる補助の数字だよ。意味なんてないさ。"],
-         ["fly","fly_magnify","Press \"raise to 17 tons\" and measure how much the cost rises. Compare it with λ."],
+         ["fly","fly_magnify","\"17톤으로 올려 보기\"를 눌러 비용이 얼마 느는지 재 봐. λ와 견줘 보고."],
          ["asst","asst_spark","7.07万円増えます! λ = 7.07とまったく同じです。λ は1トン多く作る費用、限界費用なんですね。"]],
  s4end:[["doc","doc_judge","그림의 \"닿는 점\"을 식으로 쓰면 \"만 원당 생산이 같다\"가 되고, 그때의 λ는 한계비용입니다. 견적에서 1톤 더를 요청받으면 7.07만 원보다 싸게 받으면 손해라는 뜻이죠. 여기서는 단순하게 등식 울타리 하나만 봤어요."]],
  s5:[["sia","sia_explain","次は人工知能の質問です。店舗4か所のデータで広告・割引の効果を当てるモデルは、どうやって学習するんですか?"],
      ["asst","asst_firm","これは最適化の第一歩②でやりましたね! 勾配降下です。器の底に向かって一歩ずつ。"],
      ["x3","x3_cheer","(キラキラ)"]],
  s5talk:[["robo","robo_happy","学習率は大きいほど速く下りるよ! 1.05で行こう。"],
-         ["fly","fly_point","Press \"walk to the end\" with learning rate 1.05. Then try 0.1."],
+         ["fly","fly_point","학습률 1.05로 \"끝까지 걷기\"를 눌러 봐. 그다음 0.1로도."],
          ["asst","asst_report","1.05だと底を越えてどんどん遠ざかります。0.1だと30歩で (3, 1) の近くです。"]],
  s5end:[["doc","doc_board","回帰も器で、勾配降下は底を探す歩みです。でもこの問題には囲いがありませんでした。底で傾きが0になれば終わり。では、ラグランジュ乗数はどこにあるのでしょう? モアがまさにそれを聞くはずです。"]],
  s6:[["moa","moa_think","先輩、さっきの回帰には囲いがありませんでしたよね。では回帰ではラグランジュ乗数はどう考えるんですか?"],
      ["asst","asst_tremble","うっ… そうですね。囲いがなければ λ もないのに…"],
      ["x1","x1_gasp","(ヘッ)"],["x2","x2_worry","(…)"]],
- s6talk:[["fly","fly_arms","That's why we use ridge regression, which puts a fence on the weights. Push the \"fence radius\" from 1 to 4."],
+ s6talk:[["fly","fly_arms","그래서 가중치에 울타리를 치는 회귀, 릿지를 쓰는 거야. \"울타리 반지름\"을 1에서 4까지 밀어 봐."],
          ["robo","robo_coin","囲いを広げれば λ も大きくなるよね。広いほどいいんだから!"],
          ["asst","asst_report","いいえ、逆です! 半径が3.16を超えると底が囲いの中に入るので λ = 0 になります。普通の回帰は λ = 0 のリッジでした。"]],
- s6end:[["doc","doc_judge","Ordinary regression has no fence, so there is no place for λ to appear. Ridge uses a round, smooth fence, so the step 2 \"arrows parallel\" idea works directly. In practice, read λ = 2.16 as \"loosening the weight limit (radius²) by 0.01 reduces the error by about 0.02.\" It's fine to stop here. Just remember whether the fence touches or not."]],
+ s6end:[["doc","doc_judge","보통 회귀에는 울타리가 없으니 λ가 나올 자리가 없습니다. 릿지는 둥글고 매끄러운 울타리라서 2단계의 \"화살표 나란히\"가 그대로 통하고요. 업무에서는 λ = 2.16을 \"가중치 한도(반지름²)를 0.01 풀면 오차가 약 0.02 줄어든다\"로 읽으면 됩니다. 여기서 한 번 멈춰도 괜찮아요. 울타리가 닿느냐 안 닿느냐, 그것만 기억하면 됩니다."]],
  s7:[["sia","sia_think","囲いの中での勾配降下はどうするんですか? 歩いていて囲いの外に出たら?"],
      ["asst","asst_nervous","二つの道があると聞きましたが… 同じところに行くかは…"]],
  s7talk:[["robo","robo_meh","押し戻すのと罰則を付けるのは、まったく別の方法だよ。答えも違うかもね。"],
-         ["fly","fly_point","Choose \"both\" and press \"start walking.\" Watch where the two paths stop."],
+         ["fly","fly_point","\"둘 다\"를 고르고 \"걷기 시작\"을 눌러. 두 길이 어디서 멈추는지 봐."],
          ["asst","asst_spark","両方 (0.949, 0.316) で止まります! 道は違っても同じ点ですね。"]],
- s7end:[["doc","doc_board","Whether you write ridge in \"fence form\" or \"penalty form,\" the same answer comes out for a convex bowl. Practical software uses the penalty form (deciding λ) because it doesn't need to check the fence at every step. Keep in mind, though, that if the bowl isn't convex, the two forms can diverge."]],
+ s7end:[["doc","doc_board","릿지를 \"울타리 꼴\"로 써도, \"벌점 꼴\"로 써도 볼록한 그릇에서는 같은 답이 나옵니다. 실무 프로그램이 벌점 꼴(λ를 정하는 방식)을 쓰는 이유는 걸음마다 울타리를 검사하지 않아도 되기 때문이에요. 단, 그릇이 볼록하지 않으면 두 꼴이 갈릴 수 있다는 것도 기억해 두세요."]],
  s8:[["moa","moa_think","最後の質問です。ラッソも重みの囲いですよね。ラッソも同じ方法で解けるんですか?"],
      ["asst","asst_flail","ら、ラッソは… 角があって… つまり…"],
      ["x1","x1_dizzy","(…!)"],["x3","x3_worry","(ゴクリ)"]],
  s8talk:[["robo","robo_coin","とがって微分できない場所があるなら、役に立たない方法だね。ラッソは失格!"],
-         ["fly","fly_magnify","Make the \"fence size t\" smaller than 2. See what happens to the lasso's w₂, and turn on the circle (ridge) as well."],
+         ["fly","fly_magnify","\"울타리 크기 t\"를 2보다 작게 해 봐. 라쏘의 w₂가 어떻게 되는지 보고, 원(릿지)도 같이 켜."],
          ["asst","asst_report","w₂ がちょうど0です! ひし形は角に当たり、円は横腹に当たります。角なので微分はできませんが、そのおかげで特徴をひとつ消せるんです。"]],
  s8end:[["doc","doc_judge","라쏘가 나쁜 게 아니라, 이 페이지의 연장으로는 안 풀리는 것입니다. 모서리에서는 화살표 두 개를 맞추는 대신 \"화살표가 부채꼴 안에 들어오나\"를 봐야 해요. 그 연장(서브그래디언트)은 다음 단계에서 다룹니다. 업무에서는 \"특성을 줄이고 싶으면 라쏘, 모두 조금씩 줄이고 싶으면 릿지\"로 기억하면 됩니다."]],
  duelpre:[["sia","sia_signal","質問8つ終了! 最後は対決です。ハル先輩は休んでください。"],["asst","asst_shy","ふう… まだ膝が震えてます。"],["x2","x2_relief","(ふう—)"]],
  sum:[["doc","doc_magic","三つの現場を一つの表にまとめました。円、工場、リッジは同じ方法で解けて、ラッソだけ別の延長が必要です。"]],
- outro:[["doc","doc_magic","Three lines for today.<br>① If there is a fence, the answer is the point where the contour touches the fence — there the two arrows are parallel.<br>② That scale factor λ is \"the value of one unit of the fence\": marginal cost in a factory, error reduction in ridge.<br>③ Ordinary regression is ridge with λ = 0; lasso has corners, so it needs a different extension."],
+ outro:[["doc","doc_magic","오늘의 세 줄입니다.<br>① 울타리가 있으면, 등고선이 울타리에 닿는 점이 답이다 — 그 점에서 두 화살표가 나란하다.<br>② 그 배율 λ는 \"울타리 한 단위의 값어치\": 공장에서는 한계비용, 릿지에서는 오차를 줄이는 값.<br>③ 보통 회귀는 λ = 0인 릿지, 라쏘는 모서리라서 다른 연장이 필요하다."],
         ["asst","asst_proud","最初は膝が震えていたけど… 8つとも答えられました! ショウジョウバエ研究員、アバボット、ありがとう。"],
         ["x1","x1_cheer","(パチパチ)"],["x2","x2_relief","(キラキラ)"],["x3","x3_cheer","(ふう— パチパチ)"],
         ["fly","fly_arms","当たる点だけ見つければいいんだ。まず目で、式はそのあと。"],
@@ -1127,7 +1128,7 @@ var DLG={
         ["moa","moa_sparkle","先輩の説明が一番わかりやすかったです!"],["sia","sia_proud","次の発表も楽しみにしてますね。"]]
 };
 U.dialogues(DLG);
-var CAST=[["doc","doc_front","博士","まとめと判定。"],["asst","asst_nervous","助手 ハル","今日の発表者。かなり緊張しています。"],["sia","sia_think","インターンのシア","質問担当①。順番に聞く。"],["moa","moa_think","インターンのモア","質問担当②。工場とラッソが気になる。"],["fly","fly_magnify","ショウジョウバエ研究員","The skeptical side. Helps with \"press this and see.\""],["robo","robo_coin","アバボット","確信する側。速いが時々せっかち。"]];
+var CAST=[["doc","doc_front","博士","まとめと判定。"],["asst","asst_nervous","助手 ハル","今日の発表者。かなり緊張しています。"],["sia","sia_think","インターンのシア","質問担当①。順番に聞く。"],["moa","moa_think","インターンのモア","質問担当②。工場とラッソが気になる。"],["fly","fly_magnify","ショウジョウバエ研究員","의심하는 쪽. \"이걸 눌러 봐\"로 돕는다."],["robo","robo_coin","アバボット","確信する側。速いが時々せっかち。"]];
 $('#castgrid').innerHTML=CAST.map(function(c){return '<div class="castc" style="--cc:var(--c-'+c[0]+')"><img src="'+U.spr(c[1])+'" alt="" aria-hidden="true"><div><b>'+c[2]+'</b><p>'+c[3]+'</p></div></div>';}).join('');
 U.fillImgs();
 
@@ -1854,7 +1855,7 @@ function mountExport(root){
     '<div><b>'+Math.round(100*claims.filter(function(n){return (n.source||[]).length;}).length/Math.max(1,claims.length))+'%</b><span>出典のある主張</span></div></div>'+
     '<h3>このページを引用する</h3><div class="tools"><button class="tchip cf" data-f="text" aria-pressed="true" style="background:var(--gfp,#13733a);border-color:var(--gfp,#13733a);color:var(--bg,#ffffff)">通常の文</button><button class="tchip cf" data-f="bib" aria-pressed="false">BibTeX</button><button class="tchip cf" data-f="ris" aria-pressed="false">RIS</button><button class="bt cp" type="button">コピー</button></div><pre class="cite pc"></pre>'+
     '<h3>参考文献 — 確認バッジと裏付ける概念</h3><div class="refs list"></div>'+
-    '<h3>Choose scope and format</h3><div class="tools sc" role="group" aria-label="Scope"></div><div class="tools"><button class="bt primary zip" type="button">Download bundle ZIP</button><span class="note zc"></span></div>'+
+    '<h3>範囲と形式を選ぶ</h3><div class="tools sc" role="group" aria-label="範囲"></div><div class="tools"><button class="bt primary zip" type="button">パッケージ ZIP をダウンロード</button><span class="note zc"></span></div>'+
     '<div class="files"></div><p class="note">claude.ai の画面で個別のファイルを受け取ると、.bib・.ris・.ttl・.jsonld の名前の末尾に .txt が付きます（末尾の .txt だけ削除すれば元の形式）。ZIP 内のファイルは元の名前のままです。</p>'+
     (META.seeAlso?'<p class="note">複数ページのパッケージを合わせて領域マップと突き合わせるには → <a style="color:var(--gfp,#13733a)" href="'+esc(META.seeAlso)+'"'+(/^https?:/.test(META.seeAlso)?' target="_blank" rel="noopener"':'')+'">領域マップの統合 (KG_00)</a></p>':'')+
     '<h3>人が確認する項目</h3><ul class="todo">'+todo.map(function(t){return '<li>'+esc(t)+'</li>';}).join('')+'</ul>'+
